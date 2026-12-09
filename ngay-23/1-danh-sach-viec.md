@@ -8,15 +8,15 @@ Mẫu câu: *Ta tin rằng [làm X] cho [ai] sẽ [đạt kết quả Y]. Ta bi�
 
 | # | Việc, cho ai | Kết quả muốn đạt | Giả thuyết: Ta tin rằng … sẽ … | Chỉ số, ngưỡng, ngày kiểm chứng |
 |---|---|---|---|---|
-| 1 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 2 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 3 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 4 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 5 | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> | <!-- Điền --> |
-| 6 | | | | |
-| 7 | | | | |
-| 8 | | | | |
-| 9 | | | | |
+| 1 | Xây bộ đề chuẩn 200 CV ẩn danh có nhãn từ 2 chuyên viên nhân sự cho đội sản phẩm và phòng nhân sự SME | Có thước đo chuẩn để kiểm tra chất lượng sàng lọc của AI trước khi chạy thử với khách hàng | Ta tin rằng xây bộ đề chuẩn 200 CV ẩn danh (phủ 4 nhóm vị trí SME phổ biến) có 2 chuyên viên nhân sự chấm độc lập cho phòng nhân sự SME sẽ tạo thước đo tin cậy trước khi mở Mức 0 và Mức 1 | Độ đồng thuận giữa 2 chuyên viên chấm đạt ≥ 90% trên đủ 200 CV trước ngày 25 |
+| 2 | Phân loại rủi ro tuyển dụng AI, ẩn danh dữ liệu cá nhân (PII) và gắn nhãn minh bạch AI cho phòng nhân sự SME | Đáp ứng quy định bảo vệ dữ liệu cá nhân ứng viên, minh bạch sử dụng AI và giảm thiên vị nhân khẩu học | Ta tin rằng phân loại rủi ro tuyển dụng AI và tự động che thông tin cá nhân (tên, số điện thoại, tuổi, giới tính) cho phòng nhân sự SME sẽ loại bỏ rủi ro rò rỉ PII và đáp ứng điều kiện tuân thủ lên Mức 2 | Tỷ lệ lọt PII = 0% trên 200 CV kiểm thử, 100% giao diện có thông báo AI và hoàn tất hồ sơ phân loại rủi ro trước ngày 45 |
+| 3 | Xây bộ bằng chứng đánh giá và danh sách kiểm soát rủi ro thiên vị cho đội sản phẩm và ban giám đốc SME | Có hồ sơ minh chứng chất lượng và công bằng tuyển dụng để doanh nghiệp SME yên tâm ký dùng thử | Ta tin rằng lập bộ bằng chứng gồm báo cáo đo sai số trên bộ đề chuẩn và danh sách kiểm soát 5 rủi ro thiên vị cho phòng nhân sự SME sẽ tháo gỡ rào cản pháp lý khi thuyết phục khách hàng thí điểm | Hoàn tất 1 bộ bằng chứng với mức chênh lệch điểm theo nhóm tuổi và giới tính < 3% trên 200 CV trước ngày 60 |
+| 4 | Gợi ý chấm điểm phù hợp CV theo khung năng lực riêng kèm trích dẫn bằng chứng trong CV cho chuyên viên nhân sự SME | Giảm một nửa thời gian đọc CV sơ bộ mà không bỏ sót ứng viên phù hợp | Ta tin rằng gợi ý điểm phù hợp kèm đoạn trích dẫn bằng chứng trong CV theo khung năng lực riêng cho chuyên viên nhân sự SME sẽ giúp rút ngắn 50% thời gian duyệt mỗi hồ sơ mà vẫn giữ độ chính xác cao | Thời gian duyệt giảm từ 5 phút xuống ≤ 2,5 phút/CV và tỷ lệ chuyên viên phải sửa phân loại < 15% trước ngày 60 |
+| 5 | Tạo bộ câu hỏi phỏng vấn sơ bộ cá nhân hóa theo khoảng trống CV và khung năng lực riêng cho trưởng bộ phận SME | Giúp trưởng bộ phận SME phỏng vấn đúng trọng tâm, kiểm chứng nhanh năng lực thực của ứng viên | Ta tin rằng tự động tạo 5–7 câu hỏi phỏng vấn xoáy vào lỗ hổng kinh nghiệm trong CV theo khung năng lực riêng cho phòng nhân sự SME sẽ giúp trưởng bộ phận dùng ngay câu hỏi mà không mất thời gian soạn lại | ≥ 70% câu hỏi AI gợi ý được trưởng bộ phận giữ lại dùng trực tiếp trên ≥ 100 buổi phỏng vấn trước ngày 150 |
+| 6 | Tự động sàng lọc và phân loại nhóm CV đạt hoặc không đạt rõ ràng theo tiêu chí bắt buộc cho phòng nhân sự SME | Giảm tỷ lệ CV cần người duyệt thủ công xuống 15% để đưa biên lợi nhuận vượt ngưỡng 60% | Ta tin rằng cho AI tự phân loại các CV đạt hoặc không đạt rõ ràng theo tiêu chí cứng của từng doanh nghiệp SME sẽ giảm mạnh chi phí duyệt mỗi hồ sơ mà không từ chối nhầm ứng viên đạt chuẩn | Độ chính xác phân loại ≥ 97% trên ≥ 500 CV bộ đề và tỷ lệ từ chối nhầm ứng viên đạt chuẩn = 0 trên 1.000 CV trước ngày 180 |
+| 7 | Tóm tắt bản mô tả công việc (JD) và soạn email mời hoặc từ chối phỏng vấn mẫu cho chuyên viên nhân sự SME | Giảm thời gian thao tác soạn thảo email phản hồi hành chính lặp lại cho chuyên viên nhân sự | Ta tin rằng tạo mẫu email phản hồi ứng viên tự động từ JD cho chuyên viên nhân sự SME sẽ rút ngắn thời gian gửi phản hồi mỗi hồ sơ xuống dưới 2 phút | Thời gian soạn email giảm từ 8 phút xuống ≤ 2 phút/ca trên 200 lượt gửi trước ngày 120 |
+| 8 | Phân tích video phỏng vấn sơ bộ và chấm điểm kỹ năng giao tiếp ứng viên cho phòng nhân sự SME | Loại sớm hồ sơ không phù hợp kỹ năng giao tiếp trước khi trưởng bộ phận phỏng vấn trực tiếp | Ta tin rằng phân tích video trả lời câu hỏi sơ bộ của ứng viên cho phòng nhân sự SME sẽ giúp sàng lọc trước vòng gặp mặt và nâng tỷ lệ ứng viên đạt vòng phỏng vấn trực tiếp | Tỷ lệ ứng viên qua vòng video được trưởng bộ phận chấm đạt vòng trực tiếp ≥ 75% trên ≥ 300 ứng viên trước ngày 300 |
+| 9 | Chatbot giải đáp mọi câu hỏi chung về luật lao động và phúc lợi cho ứng viên của SME | Giảm số lượng email hỏi đáp hành chính ngoài quy trình gửi về phòng nhân sự SME | Ta tin rằng triển khai chatbot trả lời câu hỏi chung về luật lao động và phúc lợi cho ứng viên của SME sẽ giảm ít nhất 30% email hỏi đáp ngoài quy trình | Giảm ≥ 30% số email hỏi đáp ngoài quy trình trong 60 ngày thử nghiệm trước ngày 180 |
 | 10 | | | | |
 
 ## Bảng 2 · Chấm điểm ưu tiên (Nhiệm vụ 2)
@@ -25,15 +25,15 @@ Cột **Điểm** và **Hạng** để trống: chạy `python3 scripts/tinh_die
 
 | # | Độ phủ (1–5) | Tác động (1–5) | Tự tin (0,5 / 0,8 / 1) | Công sức (1–5) | Sẵn sàng dữ liệu (0–1) | Sẵn sàng đánh giá (0–1) | Rủi ro bị nuốt (0–1) | Điểm | Hạng | Chọn | Lý do |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 1 | | | | | | | | | | | |
-| 2 | | | | | | | | | | | |
-| 3 | | | | | | | | | | | |
-| 4 | | | | | | | | | | | |
-| 5 | | | | | | | | | | | |
-| 6 | | | | | | | | | | | |
-| 7 | | | | | | | | | | | |
-| 8 | | | | | | | | | | | |
-| 9 | | | | | | | | | | | |
+| 1 | 5 | 5 | 0,8 | 1 | 0,5 | 0,3 | 0,1 | 13,30 | 1 | Tự làm | Việc nền tảng bắt buộc vì NV0 dòng 4 (bộ đề) đang Chưa; công sức thấp (1), độ phủ toàn sản phẩm (5) và rủi ro bị nuốt rất thấp (0,1) nên ưu tiên làm đầu tiên trước ngày 25 |
+| 2 | 5 | 4 | 0,8 | 2 | 0,6 | 0,3 | 0,1 | 5,51 | 2 | Tự làm | Hạn cứng tuân thủ theo Luật Trí tuệ nhân tạo (Điều 9, 11) và bảo vệ dữ liệu cá nhân ứng viên (NV0 dòng 5 Chưa); bắt buộc làm ở tầng Bây giờ trước khi nâng mức |
+| 3 | 4 | 3 | 0,8 | 2 | 0,4 | 0,2 | 0,1 | 2,96 | 4 | Tự làm | Bù khoảng trống NV0 dòng 3 (Chưa có bộ bằng chứng), rủi ro bị nuốt 0,1; đưa vào tầng Bây giờ để phục vụ kiểm định thiên vị và mở cổng Mức 1 |
+| 4 | 5 | 5 | 0,5 | 2 | 0,5 | 0,2 | 0,2 | 3,80 | 3 | Tự làm | Việc AI trực tiếp cốt lõi có điểm cao nhất, dựa trên khung năng lực riêng của từng SME (rủi ro bị nuốt 0,2); tự tin 0,5 do chưa có số đo thực tế nên kiểm chứng ở tầng Bây giờ |
+| 5 | 4 | 4 | 0,5 | 2 | 0,4 | 0,2 | 0,3 | 2,21 | 6 | Tự làm | Tạo giá trị khác biệt dựa trên lỗ hổng CV và khung năng lực riêng (rủi ro bị nuốt 0,3); xếp tầng Tiếp theo sau khi sàng lọc CV qua cổng Mức 1 |
+| 6 | 5 | 5 | 0,5 | 4 | 0,4 | 0,1 | 0,2 | 1,76 | 7 | Tự làm | Quy định trực tiếp biên lợi nhuận ≥ 60% ở Mức 2 nhưng công sức lớn (4) và sẵn sàng đánh giá thấp (0,1); xếp tầng Tiếp theo, chỉ bật khi qua cổng Mức 1 |
+| 7 | 4 | 2 | 0,8 | 1 | 0,7 | 0,3 | 0,9 | 2,64 | 5 | Mua | Đổi thứ hạng: điểm cao hơn việc 5 và 6 nhờ công sức 1 nhưng rủi ro bị nuốt rất cao (0,9) do mô hình nền và phần mềm ATS làm sẵn; chọn Mua/tích hợp sẵn để dồn nguồn lực vào lõi sàng lọc |
+| 8 | 3 | 3 | 0,5 | 5 | 0,2 | 0,1 | 0,6 | 0,36 | 8 | Chờ | Công sức rất lớn (5), chưa có dữ liệu video (0,2), rủi ro pháp lý và thiên vị cao; xem lại ngày 180 sau khi Mức 2 đạt cổng và có hướng dẫn tuân thủ rõ ràng |
+| 9 | 2 | 2 | 0,5 | 3 | 0,3 | 0,1 | 0,9 | 0,22 | 9 | Không làm | Ngoài trọng tâm sàng lọc CV, rủi ro bị nuốt 0,9 vì mô hình nền trả lời câu hỏi chung miễn phí và dễ gây rủi ro pháp lý nếu tư vấn sai luật lao động |
 | 10 | | | | | | | | | | | |
 
-- Vì sao việc hạng 1 đứng đầu: <!-- Điền: 1–2 câu, dẫn về hệ số nào -->
+- Vì sao việc hạng 1 đứng đầu: Việc 1 (Xây bộ đề chuẩn 200 CV) đạt điểm cao nhất (13,30) nhờ Độ phủ tối đa (5), Tác động lớn (5), Tự tin khá cao (0,8), Công sức thấp nhất (1) và Rủi ro bị nuốt rất thấp (0,1); đây cũng là điều kiện tiên quyết để khắc phục việc NV0 dòng 4 chưa có bộ đề trước khi đo chất lượng các tính năng AI.

@@ -105,10 +105,10 @@ Giờ tính từ lúc bắt đầu thực hành; trên lịch của slide (trang
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Sản phẩm AI: <!-- Điền: một câu, sản phẩm làm gì, cho ai -->
+- Họ và tên: Nguyễn Minh Quân
+- Mã học viên: 2A202603794
+- Lớp: L3 - Track 1
+- Sản phẩm AI: Trợ lý AI sàng lọc CV và tạo câu hỏi phỏng vấn sơ bộ theo khung năng lực riêng cho phòng nhân sự doanh nghiệp vừa và nhỏ (SME).
 
 | Nhiệm vụ | File |
 |---|---|
